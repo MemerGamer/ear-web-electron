@@ -1,6 +1,6 @@
 {
   "name": "ear-web-electron",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "EarWeb Electron Application",
   "main": "main.js",
   "scripts": {

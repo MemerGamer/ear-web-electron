@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0 (2026-12-06)
+
+- Sync 4 upstream commits through `108c854`.
+- Add support for the B201 hardware revision of Nothing Ear (3), plus the white variant and two new FASTPAIR model IDs.
+- Sync ring status support, fix inconsistencies in device features, and pick up upstream Bluetooth communication reliability improvements.
+
 ## 1.1.0 (2026-10-12)
 
 - Sync all 62 upstream commits through `d076e13`.
